@@ -2,7 +2,7 @@ Hello,
 
 We are glad you are interested in the MoonMath Manual and we hope you enjoy studying the intrinsics of zk-SNARKs!
 
-We understand that studying algebra, elliptic curves and zk-SNARKs is difficult. To help you get started, we have selected several exercises from the MoonMath Manual. You can download these [examples](https://github.com/LeastAuthority/moonmath-manual/files/11232321/MMM_exercises.pdf) here. 
+We understand that studying algebra, elliptic curves and zk-SNARKs is difficult. To help you get started, we have selected several exercises from the MoonMath Manual. You can download these [exercises](https://github.com/LeastAuthority/moonmath-manual/files/11232321/MMM_exercises.pdf) here. 
 
 We encourage you to start learning about zk-SNARKs and attempt to answer the selected questions. These questions are intended to help you understand what chapters are most valuable for you to study based on your personal level of experience.
 
